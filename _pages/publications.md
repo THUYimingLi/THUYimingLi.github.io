@@ -44,6 +44,11 @@ Please refer to the [Google Scholar](https://scholar.google.com.sg/citations?use
 
 
 ## Books and Technical Reports
+* [CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications](https://arxiv.org/abs/2612.18082)<br>
+  CAMEL-AI.org<br>
+  Technical Report, 2026/12. <br>
+  [[Framework Code]](https://github.com/camel-ai/camel) [[Security Evaluation Code]](https://github.com/camel-ai/benchmarks-and-applications/tree/main/applications/security_vulnerability_assessment)
+
 * [AI Data Security (in Chinese)](http://www.tup.tsinghua.edu.cn/bookscenter/book_10671901.html)<br>
   Kui Ren, Zhan Qin, Zhibo Wang, Zhongjie Ba, **Yiming Li**. <br>
   Tsinghua University Press, 2025. (<font color='red'><b>Outstanding Textbook Series, Ministry of Education of China</b></font>)
