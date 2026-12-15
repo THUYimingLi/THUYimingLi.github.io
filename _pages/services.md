@@ -19,7 +19,7 @@ redirect_from:
 
 * IEEE Symposium on Security and Privacy (**S&P**): 2027.
 * USENIX Security Symposium (**USENIX Security**): 2027.
-* The ACM Conference on Computer and Communications Security (**CCS**): 2026.
+* The ACM Conference on Computer and Communications Security (**CCS**): 2026-2027.
 * European Symposium on Security and Privacy (**EuroS&P**): 2026.
 * IEEE Conference on Secure and Trustworthy Machine Learning (**SaTML**): 2026.
 
