@@ -57,6 +57,7 @@ My research advances **Responsible AI Development** through two interconnected p
 ## News
 <div style="max-height: 250px; overflow-y: auto;">
 <ul>
+<li>12/2026: Two papers about World Model Security and T2I Security are accepted by USENIX Security 2027.</li>
 <li>12/2026: Two papers about Agent Security and T2V Security are accepted by ICLR 2027.</li>
 <li>12/2026: Many thanks to Guohao Li for inviting me to contribute to the newly released <a href="https://arxiv.org/abs/2612.18082">CAMEL Framework technical report</a>. I led the evaluation of tool-using agents’ vulnerability to indirect prompt injection (Section 6.14).</li>
 <li>12/2026: I am invited to serve as the Technical Program Committee for CCS 2027.</li>
